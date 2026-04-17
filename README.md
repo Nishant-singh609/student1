@@ -1,1 +1,2 @@
-Students Exam Scores: Extended Dataset
+A data analysis project on student performance using Python, Pandas, and Matplotlib.
+
